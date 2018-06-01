@@ -9,8 +9,8 @@ This corpus contains detail data scraped from daraz.com.np using Scrapy. This co
 
 3. In Buyer product review
 
-     20 - 1 star
-     40 - 2 stars
-     60 - 3 stars
-    80  - 4 stars
-    100 - 5 stars
+   *   20 - 1 star
+   * 40 - 2 stars
+   *  60 - 3 stars
+   *  80  - 4 stars
+   *  100 - 5 stars
